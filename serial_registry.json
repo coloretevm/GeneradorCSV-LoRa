@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T07:52:23.781Z",
+  "updated_at": "2026-12-09T09:14:27.096Z",
   "families": {
     "RTU": {
       "last_serial": 8062,
@@ -11,11 +11,11 @@
       "last_year": "2026"
     },
     "GW": {
-      "last_serial": 123,
-      "updated_at": "2026-11-19T13:53:46.208Z",
+      "last_serial": 124,
+      "updated_at": "2026-12-09T09:14:27.096Z",
       "updated_by": "DESKTOP-LORIS",
       "last_count": 1,
-      "last_range": "123-123",
+      "last_range": "124-124",
       "last_year": "2026"
     },
     "I-TIC": {
