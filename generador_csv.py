@@ -28,8 +28,8 @@ from device_manager_updater import (
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
 
-APP_VERSION = "1.135"
-APP_BUILD_NAME = "Device_Manager_v135"
+APP_VERSION = "1.136"
+APP_BUILD_NAME = "Device_Manager_v136"
 SERIAL_ADMIN_PASSWORD = "Tecnidro2024!"
 UPDATE_SETTINGS_FILE = "update_settings.json"
 SERIAL_SETTINGS_FILE = "serial_registry_settings.json"

@@ -1,7 +1,7 @@
 {
-  "version": "1.135",
-  "url": "https://raw.githubusercontent.com/coloretevm/GeneradorCSV-LoRa/main/downloads/Device_Manager_v135.exe",
-  "sha256": "9e872d9862f553172662b8dd51f312339a84e84cbe5e6e26f3b6850996a55a28",
-  "size": 61353984,
-  "notes": "LORACONT: CSV e progetto completo usano _addon_hydronet_counter, modello 297 e childnumber 0. Le RTU mantengono _addon_hydronet_valve. Migliorato il riconoscimento dei PC gia autorizzati."
+  "version": "1.136",
+  "url": "https://raw.githubusercontent.com/coloretevm/GeneradorCSV-LoRa/main/downloads/Device_Manager_v136.exe",
+  "sha256": "76daac85eeeb8bfc2b1a0c58118c296e74e059594e6824d85bf05334dd4a5e97",
+  "size": 61352960,
+  "notes": "TIC12: sei firmware 03.02.05 verificati per PIC18F47Q84. AC selettori, DC selettori e Bluetooth includono ciascuno PROD e DEBUG; le versioni precedenti restano disponibili."
 }

@@ -1,8 +1,8 @@
 # Device Manager - TECNIDRO
 
-Ultimo eseguibile e codice pubblicati: **1.135** (26/11/2026).
+Ultimo eseguibile e codice pubblicati: **1.136** (09/12/2026).
 
-[Scarica Device_Manager_v135.exe](https://github.com/coloretevm/GeneradorCSV-LoRa/raw/refs/heads/main/downloads/Device_Manager_v135.exe)
+[Scarica Device_Manager_v136.exe](https://github.com/coloretevm/GeneradorCSV-LoRa/raw/refs/heads/main/downloads/Device_Manager_v136.exe)
 
 ## Aggiornamenti automatici
 
@@ -10,7 +10,11 @@ Dalla versione 1.125 il programma controlla gli aggiornamenti GitHub in backgrou
 
 Il manifest `update_manifest.json` contiene versione, URL del download, dimensione e checksum SHA-256. Ogni nuova pubblicazione deve aggiornare questo file insieme all'eseguibile. Non occorre un token per leggere il manifest o scaricare gli aggiornamenti pubblici.
 
-Le versioni compatibili rilevano la v135 se il controllo aggiornamenti e attivo. In alternativa, usa Impostazioni > Lingua e aggiornamenti > Controlla aggiornamenti, oppure scarica direttamente l'EXE.
+Le versioni compatibili rilevano la v136 se il controllo aggiornamenti e attivo. In alternativa, usa Impostazioni > Lingua e aggiornamenti > Controlla aggiornamenti, oppure scarica direttamente l'EXE.
+
+## Novita v136
+
+TIC12 include sei firmware 03.02.05 per PIC18F47Q84: AC selettori, DC selettori e Bluetooth, ciascuno disponibile nelle varianti PROD e DEBUG. I file sono stati verificati nel pacchetto tramite SHA-256 e le versioni precedenti restano disponibili.
 
 ## Novita v135
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.136 - 09/12/2026
+
+- Pubblicati e verificati i sei firmware TIC12 03.02.05 per PIC18F47Q84.
+- AC selettori, DC selettori e Bluetooth includono ciascuno le varianti PROD e DEBUG.
+- I sei file HEX sono stati verificati nel pacchetto tramite SHA-256; le versioni firmware precedenti restano disponibili.
+- Superati 80 test automatici e la prova di avvio offline con sei prodotti e anteprima PDF.
+
 ## 1.135 - 26/11/2026
 
 - I CSV LORACONT, inclusi quelli creati dal progetto completo, usano il gruppo `_addon_hydronet_counter`; le RTU continuano a usare `_addon_hydronet_valve`.
