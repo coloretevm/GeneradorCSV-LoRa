@@ -1,6 +1,6 @@
-# Device Manager v136 - Portable Cache
+# Device Manager v138 - Portable Cache
 
-The user receives only `Device_Manager_v136.exe`. There is no installer, elevation,
+The user receives only `Device_Manager_v138.exe`. There is no installer, elevation,
 additional resource download, or Python installation on the target Windows PC.
 The small launcher uses the Windows .NET Framework and embeds the full application.
 
@@ -29,8 +29,8 @@ The cached core is not mistaken for the executable to replace.
 
 ```powershell
 python -m pip install -r requirements_device_manager.txt
-python -m PyInstaller --noconfirm --distpath dist/v136_core --workpath build/Device_Manager_v136 Device_Manager_v136.spec
-python portable_launcher/build_portable.py dist/v136_core/Device_Manager_Core dist/v136_final/Device_Manager_v136.exe
+python -m PyInstaller --noconfirm --distpath dist/v138_core --workpath build/Device_Manager_v138 Device_Manager_v138.spec
+python portable_launcher/build_portable.py dist/v138_core/Device_Manager_Core dist/v138_final/Device_Manager_v138.exe
 ```
 
 The directory build is an intermediate developer artifact, not a user deliverable.

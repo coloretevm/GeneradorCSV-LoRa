@@ -28,8 +28,8 @@ from device_manager_updater import (
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
 
-APP_VERSION = "1.136"
-APP_BUILD_NAME = "Device_Manager_v136"
+APP_VERSION = "1.138"
+APP_BUILD_NAME = "Device_Manager_v138"
 SERIAL_ADMIN_PASSWORD = "Tecnidro2024!"
 UPDATE_SETTINGS_FILE = "update_settings.json"
 SERIAL_SETTINGS_FILE = "serial_registry_settings.json"
@@ -4469,8 +4469,6 @@ FW_DOWNLOADS = {
                 ("AC SELETTORI DEBUG 03.02.05", "Master_08.11.2026.Ver_03.02.05_AC_SELETTORI_DEBUG.hex"),
                 ("DC SELETTORI DEBUG 03.02.05", "Master_08.11.2026.Ver_03.02.05_DC_SELETTORI_DEBUG.hex"),
                 ("BLE DEBUG 03.02.05", "Master_08.11.2026.Ver_03.02.05_BLE.DEBUG.hex"),
-                ("AC/NOROLL 02.00.02", "Master.15.03.2025.Ver_02.00.02.production.AC.NO_ROLLINGVALVES.hex.hex"),
-                ("DC/NOROLL 02.00.02", "Master.15.03.2025.Ver_02.00.02.production.DC.NO_ROLLINGVALVES.hex"),
             ],
         },
         {

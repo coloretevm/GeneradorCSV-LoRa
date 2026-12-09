@@ -1,7 +1,7 @@
 {
-  "version": "1.136",
-  "url": "https://raw.githubusercontent.com/coloretevm/GeneradorCSV-LoRa/main/downloads/Device_Manager_v136.exe",
-  "sha256": "76daac85eeeb8bfc2b1a0c58118c296e74e059594e6824d85bf05334dd4a5e97",
-  "size": 61352960,
-  "notes": "TIC12: sei firmware 03.02.05 verificati per PIC18F47Q84. AC selettori, DC selettori e Bluetooth includono ciascuno PROD e DEBUG; le versioni precedenti restano disponibili."
+  "version": "1.138",
+  "url": "https://raw.githubusercontent.com/coloretevm/GeneradorCSV-LoRa/main/downloads/Device_Manager_v138.exe",
+  "sha256": "cf8c1be81835aa8920fd6541c155502469ee12e36539f2748e183bd956ec7310",
+  "size": 61275648,
+  "notes": "TIC12: rimossi AC/NOROLL e DC/NOROLL 02.00.02 dal menu e dall'eseguibile. Restano AC selettori, DC selettori e Bluetooth 03.02.05, ciascuno in PROD e DEBUG."
 }

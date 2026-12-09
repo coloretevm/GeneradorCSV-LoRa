@@ -87,7 +87,7 @@ class ServiceClient:
         signed = self._identity("sign", message=message)
         if signed["id"] != self.identity["id"]:
             raise ServiceFailure("device_identity_changed")
-        headers = {"Content-Type": "application/json", "User-Agent": "Tecnidro-Device-Manager/1.136",
+        headers = {"Content-Type": "application/json", "User-Agent": "Tecnidro-Device-Manager/1.138",
                    "X-Device-ID": self.identity["id"],
                    "X-Device-Time": timestamp, "X-Device-Nonce": nonce, "X-Device-Signature": signed["signature"]}
         req = request.Request(self.origin + path, data=body if data is not None else None,

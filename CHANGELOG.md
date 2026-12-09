@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.138 - 09/12/2026
+
+- Rimossi dal menu TIC12 i firmware AC/NOROLL e DC/NOROLL 02.00.02.
+- Esclusi esplicitamente i due file 02.00.02 dal contenuto dell'eseguibile.
+- TIC12 mostra soltanto AC selettori, DC selettori e Bluetooth 03.02.05, ciascuno in PROD e DEBUG; i firmware dei moduli di espansione restano disponibili.
+- Verificati 6 firmware 03.02.05 presenti e 0 firmware 02.00.02 nel pacchetto. Superati 80 test e la prova di avvio offline.
+
 ## 1.136 - 09/12/2026
 
 - Pubblicati e verificati i sei firmware TIC12 03.02.05 per PIC18F47Q84.

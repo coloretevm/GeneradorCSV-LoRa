@@ -85,7 +85,6 @@ class GuidedTests(unittest.TestCase):
             if variant == "BLE":
                 self.assertFalse(expansion)
             else:
-                expected.append(f"{variant}/NOROLL 02.00.02")
                 self.assertEqual(expansion[0]["firmwares"][0][0], variant)
             self.assertEqual([label for label, _ in unit["firmwares"]], expected)
         self.assertEqual(firmware_for(api, "RTU", "nbiot")[0]["pic"], "PIC24FJ128GL306")
