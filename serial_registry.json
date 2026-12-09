@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:13:43.908Z",
+  "updated_at": "2026-12-09T13:15:20.628Z",
   "families": {
     "RTU": {
       "last_serial": 8062,
@@ -27,11 +27,11 @@
       "last_year": "2026"
     },
     "TIC12": {
-      "last_serial": 180,
-      "updated_at": "2026-12-09T13:13:43.908Z",
+      "last_serial": 210,
+      "updated_at": "2026-12-09T13:15:20.628Z",
       "updated_by": "LAPTOP-PU7L11GO",
-      "last_count": 0,
-      "last_range": "0180-0180",
+      "last_count": 30,
+      "last_range": "0181-0210",
       "last_year": "2026"
     }
   }
